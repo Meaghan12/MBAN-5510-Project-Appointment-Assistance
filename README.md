@@ -200,8 +200,7 @@ The system ships with four sample appointments:
 
 ## LinkedIn Demo
 
-<!-- TODO: Add LinkedIn demo video link after recording -->
-[Demo video link]
+[▶ Watch the demo on LinkedIn](https://www.linkedin.com/posts/meaghan-r-b32783356_agenticai-langgraph-healthcareinnovation-activity-7432647307155791872-xJi4?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFi_VpYBAvN7BLH2EogSvLqGOLXpiTe2pwc)
 
 ---
 
